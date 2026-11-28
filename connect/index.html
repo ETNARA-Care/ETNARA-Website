@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ETNARA Connect conectará a familias en Puerto Rico con agencias de cuido y cuidadores independientes. Déjanos saber tu interés y te avisamos cuando abramos.">
+<meta name="theme-color" content="#092B57">
+<title>ETNARA Connect | El cuidado que necesitas, más cerca de ti</title>
+<link rel="canonical" href="https://connect.etnaracare.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ETNARA Connect">
+<meta property="og:locale" content="es_LA">
+<meta property="og:url" content="https://connect.etnaracare.com/">
+<meta property="og:title" content="ETNARA Connect | El cuidado que necesitas, más cerca de ti">
+<meta property="og:description" content="Familias, agencias de cuido y cuidadores independientes de Puerto Rico, en una sola plataforma. Déjanos saber tu interés.">
+<meta property="og:image" content="https://etnaracare.com/og-image.jpg?v=2">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://etnaracare.com/favicon.svg?v=1" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://etnaracare.com/apple-touch-icon.png?v=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#092B57;--navy-deep:#071F41;--navy-line:#23497A;
+  --cream:#F7F4EC;--sand:#EFE9DD;--card:#FCFAF5;--line:#E3DCCD;
+  --ink:#0E2240;--muted:#55657A;--on-navy:#C9D4DF;
+  --sage:#8FA88B;--sage-ink:#4F6B4E;--green-bg:#E3ECDF;--gold-bg:#F4EAD3;--gold-ink:#7A5414;--clay-ink:#8A3F1E;
+  --serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;border-radius:8px;z-index:10}
+header{background:var(--navy);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{display:flex;align-items:baseline;gap:6px;text-decoration:none;font-size:22px}
+.brand b{font-family:var(--sans);font-weight:700;letter-spacing:.06em}
+.brand i{font-family:var(--serif);font-weight:400}
+.bar nav{display:flex;gap:18px;font-size:14px}
+.bar nav a{text-decoration:none;color:var(--on-navy)}
+.bar nav a:hover{color:#fff}
+@media (max-width:640px){.bar nav{display:none}}
+.pill{display:inline-block;border-radius:999px;padding:12px 22px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:var(--sans)}
+.pill-cream{background:var(--cream);color:var(--navy)}
+.pill-ghost{border-color:var(--on-navy);color:#fff;background:transparent}
+.pill-navy{background:var(--navy);color:#fff}
+.hero{background:var(--navy);color:#fff;padding:40px 0 72px}
+.kicker{font-size:12px;letter-spacing:.16em;color:var(--on-navy);margin:0 0 14px}
+.badge{display:inline-block;margin-left:8px;padding:3px 10px;border-radius:999px;background:var(--gold-bg);color:var(--gold-ink);letter-spacing:.04em;font-weight:600}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,6vw,58px);line-height:1.08;margin:0 0 18px;max-width:14ch}
+h1 em{color:var(--sage)}
+.lead{font-size:18px;color:var(--on-navy);max-width:56ch;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+section{padding:64px 0}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,38px);margin:0 0 12px;line-height:1.15}
+.sub{color:var(--muted);max-width:62ch;margin:0 0 32px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card h3{margin:0 0 8px;font-size:18px}
+.card p{margin:0;color:var(--muted)}
+.card ul{margin:12px 0 0;padding-left:18px;color:var(--muted)}
+.card li{margin:4px 0}
+.step-n{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--green-bg);color:var(--sage-ink);font-weight:700;margin-bottom:12px}
+.who{background:var(--sand)}
+.tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.04em;padding:3px 10px;border-radius:999px;background:var(--green-bg);color:var(--sage-ink);margin-bottom:10px}
+.trust{background:#fff}
+.form-sec{background:var(--sand)}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:grid;gap:16px;grid-template-columns:1fr 1fr;max-width:760px}
+@media (max-width:640px){form{grid-template-columns:1fr}}
+.wide{grid-column:1/-1}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--navy);outline-offset:1px}
+fieldset{border:0;padding:0;margin:0}
+.roles{display:flex;flex-wrap:wrap;gap:10px}
+.roles label{font-weight:500;display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;margin:0;cursor:pointer}
+.roles input{width:auto;margin:0}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--muted)}
+.check input{width:auto;margin-top:3px}
+.note{font-size:13px;color:var(--muted);margin:0}
+.warn{font-size:13px;color:var(--clay-ink);margin:0}
+.err{color:var(--clay-ink);font-size:14px;margin:0}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ok{background:var(--green-bg);color:var(--sage-ink);border-radius:14px;padding:16px;max-width:760px}
+footer{background:var(--navy-deep);color:var(--on-navy);padding:36px 0;font-size:14px}
+footer a{color:#fff}
+.legal{max-width:70ch}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./" aria-label="ETNARA Connect, inicio"><b>ETNARA</b><i>Connect</i></a>
+    <nav aria-label="Principal">
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#para-quien">Para quién</a>
+      <a href="#confianza">Confianza</a>
+      <a href="#interes">Avísame</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="hero" aria-labelledby="titulo">
+  <div class="wrap">
+    <p class="kicker">ECOSISTEMA ETNARA · PUERTO RICO <span class="badge">Próximamente</span></p>
+    <h1 id="titulo">El cuidado que necesitas, <em>más cerca de ti.</em></h1>
+    <p class="lead">ETNARA Connect conectará a familias que buscan cuido para un adulto mayor o una persona dependiente con agencias de cuido y cuidadores independientes de Puerto Rico, según sus necesidades, su municipio y su disponibilidad.</p>
+    <div class="cta">
+      <a class="pill pill-cream" href="#interes" data-perfil="familia">Busco cuido</a>
+      <a class="pill pill-ghost" href="#interes" data-perfil="agencia">Tengo una agencia</a>
+      <a class="pill pill-ghost" href="#interes" data-perfil="cuidador">Soy cuidador/a independiente</a>
+    </div>
+  </div>
+</section>
+
+<section id="como-funciona" aria-labelledby="como-titulo">
+  <div class="wrap">
+    <h2 id="como-titulo">Cómo funcionará</h2>
+    <p class="sub">Sencillo desde el celular, con tu consentimiento en cada paso.</p>
+    <div class="grid">
+      <article class="card"><span class="step-n">1</span><h3>La familia cuenta qué necesita</h3><p>Municipio, horario, tipo de cuido y fecha de inicio. Sin costo para las familias.</p></article>
+      <article class="card"><span class="step-n">2</span><h3>Proveedores compatibles responden</h3><p>Solo agencias y cuidadores verificados, cerca y con disponibilidad confirmada, reciben la solicitud.</p></article>
+      <article class="card"><span class="step-n">3</span><h3>Acuerdan el servicio</h3><p>La familia compara, conversa y elige. El servicio acordado puede continuar en ETNARA Care.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="who" id="para-quien" aria-labelledby="quien-titulo">
+  <div class="wrap">
+    <h2 id="quien-titulo">Para quién es</h2>
+    <p class="sub">Una sola plataforma para quien busca cuido y para quien lo ofrece.</p>
+    <div class="grid">
+      <article class="card" id="familias"><span class="tag">Familias</span><h3>Encuentra cuido con confianza</h3>
+        <ul><li>Gratis para las familias.</li><li>Proveedores verificados y cerca de ti.</li><li>Tú decides qué compartes y con quién.</li></ul></article>
+      <article class="card" id="agencias"><span class="tag">Agencias de cuido</span><h3>Recibe solicitudes compatibles</h3>
+        <ul><li>Solicitudes de tu zona y tus servicios.</li><li>Cero comisión por los servicios de cuido.</li><li>Conectado con ETNARA Care para administrar el servicio.</li></ul></article>
+      <article class="card" id="cuidadores"><span class="tag">Cuidadores independientes</span><h3>Haz crecer tu práctica</h3>
+        <ul><li>Perfil verificado.</li><li>Solicitudes según tu disponibilidad.</li><li>Organiza tu trabajo con ETNARA Care.</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="trust" id="confianza" aria-labelledby="confianza-titulo">
+  <div class="wrap">
+    <h2 id="confianza-titulo">Seguridad y privacidad primero</h2>
+    <p class="sub">ETNARA Connect se está terminando con los mismos controles de seguridad de ETNARA Care. Abriremos cada función solo cuando esté verificada.</p>
+    <div class="grid">
+      <article class="card"><h3>Datos aislados</h3><p>La información de cada agencia queda separada de la de las demás.</p></article>
+      <article class="card"><h3>Tu consentimiento</h3><p>Nada pasa a un proveedor ni a ETNARA Care sin tu autorización.</p></article>
+      <article class="card"><h3>Verificación de proveedores</h3><p>Las agencias y los cuidadores se verifican antes de recibir solicitudes.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="form-sec" id="interes" aria-labelledby="interes-titulo">
+  <div class="wrap">
+    <h2 id="interes-titulo">Avísame cuando abra</h2>
+    <p class="sub">Déjanos tu interés y te escribiremos cuando ETNARA Connect esté disponible para ti. Todavía no recibimos solicitudes de cuido ni registros.</p>
+    <form id="form-interes" novalidate>
+      <fieldset class="wide">
+        <legend style="font-weight:600;font-size:14px;margin-bottom:6px">Soy</legend>
+        <div class="roles">
+          <label><input type="radio" name="perfil" value="familia" required> Familia</label>
+          <label><input type="radio" name="perfil" value="agencia"> Agencia de cuido</label>
+          <label><input type="radio" name="perfil" value="cuidador"> Cuidador/a independiente</label>
+        </div>
+      </fieldset>
+      <div><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" maxlength="120" required></div>
+      <div><label for="f-municipio">Municipio</label><input id="f-municipio" name="municipio" type="text" autocomplete="address-level2" maxlength="60" required></div>
+      <div><label for="f-email">Correo electrónico</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="254"></div>
+      <div><label for="f-telefono">Teléfono (opcional)</label><input id="f-telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" maxlength="30"></div>
+      <div class="wide" id="campo-org" hidden><label for="f-org">Nombre de la agencia</label><input id="f-org" name="organizacion" type="text" autocomplete="organization" maxlength="160"></div>
+      <div class="wide"><label for="f-mensaje">Comentario (opcional)</label><textarea id="f-mensaje" name="mensaje" rows="3" maxlength="600"></textarea>
+        <p class="warn">Por favor, no incluyas información médica ni datos de salud de ninguna persona.</p></div>
+      <div class="hp" aria-hidden="true"><label for="f-sitio">Sitio web</label><input id="f-sitio" name="sitio" type="text" tabindex="-1" autocomplete="off"></div>
+      <label class="check wide"><input type="checkbox" id="f-acepto" required> Acepto que ETNARA use estos datos solo para avisarme sobre ETNARA Connect. Puedo pedir que los borren escribiendo a contacto@etnaracare.com.</label>
+      <p class="err wide" id="form-error" role="alert" hidden></p>
+      <div class="wide"><button class="pill pill-navy" type="submit">Enviar</button></div>
+      <p class="note wide">Al enviar se abrirá tu correo con el mensaje listo para <b>contacto@etnaracare.com</b>. Solo tienes que tocar Enviar. Esta página no guarda tus datos.</p>
+    </form>
+    <div class="ok" id="form-ok" role="status" hidden>Listo. Si se abrió tu correo, toca Enviar para completar. Si no se abrió, escríbenos a <a href="mailto:contacto@etnaracare.com">contacto@etnaracare.com</a>.</div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap legal">
+    <p><b>ETNARA Connect es una plataforma tecnológica.</b> ETNARA no presta servicios de cuido directamente: cada agencia o cuidador independiente es responsable de los servicios que ofrece.</p>
+    <p>Parte del ecosistema <a href="https://etnaracare.com/">ETNARA Care</a> · Desarrollado en Puerto Rico · <a href="mailto:contacto@etnaracare.com">contacto@etnaracare.com</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var form = document.getElementById('form-interes');
+  var err = document.getElementById('form-error');
+  var ok = document.getElementById('form-ok');
+  var org = document.getElementById('campo-org');
+  var NOMBRES = { familia: 'Familia', agencia: 'Agencia de cuido', cuidador: 'Cuidador/a independiente' };
+
+  function perfil() { var r = form.querySelector('input[name="perfil"]:checked'); return r ? r.value : ''; }
+  function sync() { org.hidden = perfil() !== 'agencia'; }
+  form.addEventListener('change', sync);
+
+  document.querySelectorAll('[data-perfil]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var r = form.querySelector('input[name="perfil"][value="' + a.getAttribute('data-perfil') + '"]');
+      if (r) { r.checked = true; sync(); }
+    });
+  });
+
+  function v(id) { return (document.getElementById(id).value || '').trim(); }
+  function show(msg) { err.textContent = msg; err.hidden = !msg; }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (v('f-sitio')) return; // trampa para robots
+    var p = perfil(), nombre = v('f-nombre'), municipio = v('f-municipio'), email = v('f-email'), tel = v('f-telefono');
+    if (!p) return show('Escoge si eres familia, agencia o cuidador/a independiente.');
+    if (!nombre || !municipio) return show('Escribe tu nombre y tu municipio.');
+    if (!email && !tel) return show('Déjanos un correo o un teléfono para avisarte.');
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return show('Revisa tu correo electrónico.');
+    if (p === 'agencia' && !v('f-org')) return show('Escribe el nombre de la agencia.');
+    if (!document.getElementById('f-acepto').checked) return show('Para avisarte necesitamos tu autorización.');
+    show('');
+    var lineas = ['Perfil: ' + NOMBRES[p], 'Nombre: ' + nombre, 'Municipio: ' + municipio];
+    if (p === 'agencia') lineas.push('Agencia: ' + v('f-org'));
+    if (email) lineas.push('Correo: ' + email);
+    if (tel) lineas.push('Teléfono: ' + tel);
+    if (v('f-mensaje')) lineas.push('', 'Comentario: ' + v('f-mensaje'));
+    lineas.push('', 'Acepto que ETNARA use estos datos solo para avisarme sobre ETNARA Connect.');
+    var asunto = 'Interés en ETNARA Connect · ' + NOMBRES[p];
+    window.location.href = 'mailto:contacto@etnaracare.com?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(lineas.join('\n'));
+    ok.hidden = false;
+  });
+})();
+</script>
+</body>
+</html>

@@ -394,6 +394,7 @@ section[id]{scroll-margin-top:76px}
 .connect-ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--navy-soft);color:var(--sage-light)}
 .connect-card h3{font-size:20px;margin:20px 0 10px}
 .connect-card p{font-size:15px;line-height:1.6;color:var(--on-navy)}
+.connect-cta{margin-top:18px;min-height:44px}
 .connect-note{display:flex;gap:12px;align-items:flex-start;margin-top:20px;border:1px dashed var(--navy-line);border-radius:18px;padding:18px 22px;color:var(--sage-light)}
 .connect-note svg{flex:none;margin-top:2px}
 .connect-note p{margin:0;font-size:14.5px;line-height:1.6;color:var(--on-navy)}

@@ -6,17 +6,17 @@
 <meta name="description" content="ETNARA Connect conectará a familias en Puerto Rico con agencias de cuido y cuidadores independientes. Déjanos saber tu interés y te avisamos cuando abramos.">
 <meta name="theme-color" content="#092B57">
 <title>ETNARA Connect | El cuidado que necesitas, más cerca de ti</title>
-<link rel="canonical" href="https://connect.etnaracare.com/">
+<link rel="canonical" href="https://etnaracare.com/connect/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ETNARA Connect">
 <meta property="og:locale" content="es_LA">
-<meta property="og:url" content="https://connect.etnaracare.com/">
+<meta property="og:url" content="https://etnaracare.com/connect/">
 <meta property="og:title" content="ETNARA Connect | El cuidado que necesitas, más cerca de ti">
 <meta property="og:description" content="Familias, agencias de cuido y cuidadores independientes de Puerto Rico, en una sola plataforma. Déjanos saber tu interés.">
 <meta property="og:image" content="https://etnaracare.com/og-image.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="https://etnaracare.com/favicon.svg?v=1" type="image/svg+xml">
-<link rel="apple-touch-icon" href="https://etnaracare.com/apple-touch-icon.png?v=1">
+<link rel="icon" href="../favicon.svg?v=1" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png?v=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -36,9 +36,13 @@ a{color:inherit}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;border-radius:8px;z-index:10}
 header{background:var(--navy);color:#fff}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
-.brand{display:flex;align-items:baseline;gap:6px;text-decoration:none;font-size:22px}
-.brand b{font-family:var(--sans);font-weight:700;letter-spacing:.06em}
-.brand i{font-family:var(--serif);font-weight:400}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.iso{width:40px;height:40px;border-radius:10px;background:var(--cream);position:relative;display:grid;place-items:center;flex:none}
+.iso-e{font-family:var(--serif);font-size:26px;color:var(--navy);line-height:1}
+.iso-bar{position:absolute;left:13px;top:19px;width:14px;height:3px;border-radius:2px;background:var(--sage)}
+.wordmark{display:flex;flex-direction:column;line-height:1}
+.wordmark b{font-weight:600;letter-spacing:.24em;font-size:15px}
+.wordmark i{font-family:var(--serif);font-size:13px;color:#B9CDB3;margin-top:4px}
 .bar nav{display:flex;gap:18px;font-size:14px}
 .bar nav a{text-decoration:none;color:var(--on-navy)}
 .bar nav a:hover{color:#fff}
@@ -87,19 +91,28 @@ fieldset{border:0;padding:0;margin:0}
 .ok{background:var(--green-bg);color:var(--sage-ink);border-radius:14px;padding:16px;max-width:760px}
 footer{background:var(--navy-deep);color:var(--on-navy);padding:36px 0;font-size:14px}
 footer a{color:#fff}
-.legal{max-width:70ch}
+.legal p{max-width:70ch}
+.card-cta{margin-top:18px;min-height:44px}
+.care-sec{background:var(--navy);color:#fff}
+.care-sec h2{color:#fff}.care-sec .sub{color:var(--on-navy)}
+.care-sec .card{background:#0B3366;border-color:#23497A}
+.care-sec .card h3{color:#fff}.care-sec .card p{color:var(--on-navy)}
+.pill{min-height:44px}
+@media (max-width:640px){.cta .pill{width:100%;text-align:center}}
 </style>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header>
   <div class="wrap bar">
-    <a class="brand" href="./" aria-label="ETNARA Connect, inicio"><b>ETNARA</b><i>Connect</i></a>
+    <a class="brand" href="./" aria-label="ETNARA Connect, inicio"><span class="iso" aria-hidden="true"><span class="iso-e">E</span><span class="iso-bar"></span></span><span class="wordmark"><b>ETNARA</b><i>Connect</i></span></a>
     <nav aria-label="Principal">
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#para-quien">Para quién</a>
       <a href="#confianza">Confianza</a>
-      <a href="#interes">Avísame</a>
+      <a href="#care">ETNARA Care</a>
+      <a href="#interes">Lanzamiento</a>
+      <a href="../">etnaracare.com</a>
     </nav>
   </div>
 </header>
@@ -111,9 +124,9 @@ footer a{color:#fff}
     <h1 id="titulo">El cuidado que necesitas, <em>más cerca de ti.</em></h1>
     <p class="lead">ETNARA Connect conectará a familias que buscan cuido para un adulto mayor o una persona dependiente con agencias de cuido y cuidadores independientes de Puerto Rico, según sus necesidades, su municipio y su disponibilidad.</p>
     <div class="cta">
-      <a class="pill pill-cream" href="#interes" data-perfil="familia">Busco cuido</a>
-      <a class="pill pill-ghost" href="#interes" data-perfil="agencia">Tengo una agencia</a>
-      <a class="pill pill-ghost" href="#interes" data-perfil="cuidador">Soy cuidador/a independiente</a>
+      <a class="pill pill-cream" href="#familias">Busco servicios de cuido</a>
+      <a class="pill pill-ghost" href="#proveedores">Soy proveedor de cuido</a>
+      <a class="pill pill-ghost" href="#interes">Recibir información del lanzamiento</a>
     </div>
   </div>
 </section>
@@ -136,11 +149,26 @@ footer a{color:#fff}
     <p class="sub">Una sola plataforma para quien busca cuido y para quien lo ofrece.</p>
     <div class="grid">
       <article class="card" id="familias"><span class="tag">Familias</span><h3>Encuentra cuido con confianza</h3>
-        <ul><li>Gratis para las familias.</li><li>Proveedores verificados y cerca de ti.</li><li>Tú decides qué compartes y con quién.</li></ul></article>
-      <article class="card" id="agencias"><span class="tag">Agencias de cuido</span><h3>Recibe solicitudes compatibles</h3>
-        <ul><li>Solicitudes de tu zona y tus servicios.</li><li>Cero comisión por los servicios de cuido.</li><li>Conectado con ETNARA Care para administrar el servicio.</li></ul></article>
+        <ul><li>Gratis para las familias.</li><li>Proveedores verificados y cerca de ti.</li><li>Tú decides qué compartes y con quién.</li></ul>
+        <a class="pill pill-navy card-cta" href="#interes" data-perfil="familia">Avísame cuando abra</a></article>
+      <article class="card" id="proveedores"><span class="tag">Agencias de cuido</span><h3>Recibe solicitudes compatibles</h3>
+        <ul><li>Solicitudes de tu zona y tus servicios.</li><li>Cero comisión por los servicios de cuido.</li><li>Conectado con ETNARA Care para administrar el servicio.</li></ul>
+        <a class="pill pill-navy card-cta" href="#interes" data-perfil="agencia">Quiero información</a></article>
       <article class="card" id="cuidadores"><span class="tag">Cuidadores independientes</span><h3>Haz crecer tu práctica</h3>
-        <ul><li>Perfil verificado.</li><li>Solicitudes según tu disponibilidad.</li><li>Organiza tu trabajo con ETNARA Care.</li></ul></article>
+        <ul><li>Perfil verificado.</li><li>Solicitudes según tu disponibilidad.</li><li>Organiza tu trabajo con ETNARA Care.</li></ul>
+        <a class="pill pill-navy card-cta" href="#interes" data-perfil="cuidador">Quiero información</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="care-sec" id="care" aria-labelledby="care-titulo">
+  <div class="wrap">
+    <h2 id="care-titulo">Integrado con ETNARA Care</h2>
+    <p class="sub">Connect ayuda a encontrar el servicio. ETNARA Care ayuda a darlo bien cada día.</p>
+    <div class="grid">
+      <article class="card"><h3>Sin volver a empezar</h3><p>Con la autorización de la familia, el servicio acordado pasa a ETNARA Care sin volver a escribir sus datos.</p></article>
+      <article class="card"><h3>Todo en un lugar</h3><p>La agencia o el cuidador administra allí los turnos, el personal y la comunicación con la familia.</p></article>
+      <article class="card"><h3>Una sola cuenta</h3><p>Los proveedores de Connect usan ETNARA Care y entran con su misma cuenta.</p></article>
     </div>
   </div>
 </section>
@@ -178,7 +206,7 @@ footer a{color:#fff}
       <div class="wide"><label for="f-mensaje">Comentario (opcional)</label><textarea id="f-mensaje" name="mensaje" rows="3" maxlength="600"></textarea>
         <p class="warn">Por favor, no incluyas información médica ni datos de salud de ninguna persona.</p></div>
       <div class="hp" aria-hidden="true"><label for="f-sitio">Sitio web</label><input id="f-sitio" name="sitio" type="text" tabindex="-1" autocomplete="off"></div>
-      <label class="check wide"><input type="checkbox" id="f-acepto" required> Acepto que ETNARA use estos datos solo para avisarme sobre ETNARA Connect. Puedo pedir que los borren escribiendo a contacto@etnaracare.com.</label>
+      <label class="check wide"><input type="checkbox" id="f-acepto" required> Acepto que ETNARA use estos datos solo para avisarme sobre ETNARA Connect. Se conservan hasta el lanzamiento y como máximo 12 meses, y puedo pedir que los borren antes escribiendo a contacto@etnaracare.com.</label>
       <p class="err wide" id="form-error" role="alert" hidden></p>
       <div class="wide"><button class="pill pill-navy" type="submit">Enviar</button></div>
       <p class="note wide">Al enviar se abrirá tu correo con el mensaje listo para <b>contacto@etnaracare.com</b>. Solo tienes que tocar Enviar. Esta página no guarda tus datos.</p>

@@ -203,13 +203,11 @@ footer a{color:#fff}
       <div><label for="f-email">Correo electrónico</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="254"></div>
       <div><label for="f-telefono">Teléfono (opcional)</label><input id="f-telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" maxlength="30"></div>
       <div class="wide" id="campo-org" hidden><label for="f-org">Nombre de la agencia</label><input id="f-org" name="organizacion" type="text" autocomplete="organization" maxlength="160"></div>
-      <div class="wide"><label for="f-mensaje">Comentario (opcional)</label><textarea id="f-mensaje" name="mensaje" rows="3" maxlength="600"></textarea>
-        <p class="warn">Por favor, no incluyas información médica ni datos de salud de ninguna persona.</p></div>
       <div class="hp" aria-hidden="true"><label for="f-sitio">Sitio web</label><input id="f-sitio" name="sitio" type="text" tabindex="-1" autocomplete="off"></div>
       <label class="check wide"><input type="checkbox" id="f-acepto" required> Acepto que ETNARA use estos datos solo para avisarme sobre ETNARA Connect. Se conservan hasta el lanzamiento y como máximo 12 meses, y puedo pedir que los borren antes escribiendo a contacto@etnaracare.com.</label>
       <p class="err wide" id="form-error" role="alert" hidden></p>
       <div class="wide"><button class="pill pill-navy" type="submit">Enviar</button></div>
-      <p class="note wide">Al enviar se abrirá tu correo con el mensaje listo para <b>contacto@etnaracare.com</b>. Solo tienes que tocar Enviar. Esta página no guarda tus datos.</p>
+      <p class="note wide">No te pedimos información médica: solo lo necesario para avisarte. Al enviar se abrirá tu correo con el mensaje listo para <b>contacto@etnaracare.com</b>. Solo tienes que tocar Enviar. Esta página no guarda tus datos.</p>
     </form>
     <div class="ok" id="form-ok" role="status" hidden>Listo. Si se abrió tu correo, toca Enviar para completar. Si no se abrió, escríbenos a <a href="mailto:contacto@etnaracare.com">contacto@etnaracare.com</a>.</div>
   </div>
@@ -260,7 +258,6 @@ footer a{color:#fff}
     if (p === 'agencia') lineas.push('Agencia: ' + v('f-org'));
     if (email) lineas.push('Correo: ' + email);
     if (tel) lineas.push('Teléfono: ' + tel);
-    if (v('f-mensaje')) lineas.push('', 'Comentario: ' + v('f-mensaje'));
     lineas.push('', 'Acepto que ETNARA use estos datos solo para avisarme sobre ETNARA Connect.');
     var asunto = 'Interés en ETNARA Connect · ' + NOMBRES[p];
     window.location.href = 'mailto:contacto@etnaracare.com?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(lineas.join('\n'));

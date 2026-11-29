@@ -83,7 +83,7 @@ fieldset{border:0;padding:0;margin:0}
 .roles label{font-weight:500;display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;margin:0;cursor:pointer}
 .roles input{width:auto;margin:0}
 .check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--muted)}
-.check input{width:auto;margin-top:3px}
+.check input{width:22px;height:22px;flex:none;margin-top:0}
 .note{font-size:13px;color:var(--muted);margin:0}
 .warn{font-size:13px;color:var(--clay-ink);margin:0}
 .err{color:var(--clay-ink);font-size:14px;margin:0}
@@ -204,7 +204,7 @@ footer a{color:#fff}
       <div><label for="f-telefono">Teléfono (opcional)</label><input id="f-telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" maxlength="30"></div>
       <div class="wide" id="campo-org" hidden><label for="f-org">Nombre de la agencia</label><input id="f-org" name="organizacion" type="text" autocomplete="organization" maxlength="160"></div>
       <div class="hp" aria-hidden="true"><label for="f-sitio">Sitio web</label><input id="f-sitio" name="sitio" type="text" tabindex="-1" autocomplete="off"></div>
-      <label class="check wide"><input type="checkbox" id="f-acepto" required> Acepto que ETNARA use estos datos solo para avisarme sobre ETNARA Connect. Se conservan hasta el lanzamiento y como máximo 12 meses, y puedo pedir que los borren antes escribiendo a contacto@etnaracare.com.</label>
+      <label class="check wide"><input type="checkbox" id="f-acepto" required> <span>Acepto que ETNARA use estos datos solo para avisarme sobre ETNARA Connect. Se conservan hasta el lanzamiento y como máximo 12 meses, y puedo pedir que los borren antes escribiendo a contacto@etnaracare.com. Lee el <a href="privacidad.html">aviso de privacidad</a>.</span></label>
       <p class="err wide" id="form-error" role="alert" hidden></p>
       <div class="wide"><button class="pill pill-navy" type="submit">Enviar</button></div>
       <p class="note wide">No te pedimos información médica: solo lo necesario para avisarte. Al enviar se abrirá tu correo con el mensaje listo para <b>contacto@etnaracare.com</b>. Solo tienes que tocar Enviar. Esta página no guarda tus datos.</p>
@@ -217,7 +217,7 @@ footer a{color:#fff}
 <footer>
   <div class="wrap legal">
     <p><b>ETNARA Connect es una plataforma tecnológica.</b> ETNARA no presta servicios de cuido directamente: cada agencia o cuidador independiente es responsable de los servicios que ofrece.</p>
-    <p>Parte del ecosistema <a href="https://etnaracare.com/">ETNARA Care</a> · Desarrollado en Puerto Rico · <a href="mailto:contacto@etnaracare.com">contacto@etnaracare.com</a></p>
+    <p>Parte del ecosistema <a href="https://etnaracare.com/">ETNARA Care</a> · Desarrollado en Puerto Rico · <a href="privacidad.html">Aviso de privacidad</a> · <a href="mailto:contacto@etnaracare.com">contacto@etnaracare.com</a></p>
   </div>
 </footer>
 

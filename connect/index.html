@@ -99,6 +99,10 @@ footer a{color:#fff}
 .care-sec .card h3{color:#fff}.care-sec .card p{color:var(--on-navy)}
 .pill{min-height:44px}
 @media (max-width:640px){.cta .pill{width:100%;text-align:center}}
+.fechas{list-style:none;padding:0;margin:0 0 10px;display:grid;gap:10px;max-width:56ch}
+.fechas li{background:rgba(255,255,255,.08);border-radius:14px;padding:12px 16px;color:var(--on-navy);font-size:15px}
+.fechas strong{display:block;color:#fff;font-size:17px}
+.nota-fechas{font-size:13px;color:var(--on-navy);max-width:56ch;margin:0 0 28px}
 </style>
 </head>
 <body>
@@ -120,9 +124,14 @@ footer a{color:#fff}
 <main id="contenido">
 <section class="hero" aria-labelledby="titulo">
   <div class="wrap">
-    <p class="kicker">ECOSISTEMA ETNARA · PUERTO RICO <span class="badge">Próximamente</span></p>
+    <p class="kicker">ECOSISTEMA ETNARA · PUERTO RICO <span class="badge">Diciembre 2026</span></p>
     <h1 id="titulo">El cuidado que necesitas, <em>más cerca de ti.</em></h1>
     <p class="lead">ETNARA Connect conectará a familias que buscan cuido para un adulto mayor o una persona dependiente con agencias de cuido y cuidadores independientes de Puerto Rico, según sus necesidades, su municipio y su disponibilidad.</p>
+    <ul class="fechas" aria-label="Fechas previstas del lanzamiento">
+      <li><strong>14 de diciembre</strong> Agencias y cuidadores independientes comienzan su registro y verificación.</li>
+      <li><strong>21 de diciembre</strong> Las familias pueden solicitar servicios de cuido, gratis.</li>
+    </ul>
+    <p class="nota-fechas">Fechas previstas. Abriremos cada etapa solo cuando sus controles de seguridad y privacidad estén verificados.</p>
     <div class="cta">
       <a class="pill pill-cream" href="#familias">Busco servicios de cuido</a>
       <a class="pill pill-ghost" href="#proveedores">Soy proveedor de cuido</a>
@@ -188,7 +197,7 @@ footer a{color:#fff}
 <section class="form-sec" id="interes" aria-labelledby="interes-titulo">
   <div class="wrap">
     <h2 id="interes-titulo">Avísame cuando abra</h2>
-    <p class="sub">Déjanos tu interés y te escribiremos cuando ETNARA Connect esté disponible para ti. Todavía no recibimos solicitudes de cuido ni registros.</p>
+    <p class="sub">Déjanos tu interés y te escribiremos cuando ETNARA Connect esté disponible para ti. Todavía no recibimos solicitudes de cuido ni registros: los proveedores podrán registrarse desde el 14 de diciembre y las familias solicitar servicios desde el 21 de diciembre (fechas previstas).</p>
     <form id="form-interes" novalidate>
       <fieldset class="wide">
         <legend style="font-weight:600;font-size:14px;margin-bottom:6px">Soy</legend>

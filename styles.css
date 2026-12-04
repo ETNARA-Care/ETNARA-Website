@@ -444,3 +444,35 @@ section[id]{scroll-margin-top:76px}
 .nav a.nav-connect{color:var(--sage-light);white-space:nowrap}
 .nav a.nav-connect:hover{color:var(--cream)}
 @media (min-width:901px) and (max-width:1240px){.nav .nc-pre{display:none}}
+
+/* Precios: pestañas por modalidad y tarjetas compactas en el celular */
+.pricing-tabs{display:inline-flex;gap:4px;padding:5px;border:1px solid var(--line);border-radius:999px;background:#fff;margin-top:8px;max-width:100%}
+.pricing-tabs[hidden]{display:none}
+.pricing-tabs button{font:inherit;font-size:14.5px;font-weight:600;color:var(--navy);background:transparent;border:0;border-radius:999px;padding:11px 18px;min-height:44px;cursor:pointer}
+.pricing-tabs button[aria-selected="true"]{background:var(--navy);color:var(--cream)}
+.pricing-tabs button:focus-visible{outline:2px solid var(--sage-ink);outline-offset:2px}
+.pricing-group[hidden]{display:none}
+.pricing-group+.pricing-group{margin-top:2.5rem}
+.has-tabs .pricing-subtitle{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.has-tabs .pricing-group>.pricing-note{margin-top:22px!important}
+@media (max-width:640px){
+  .pricing-tabs{display:flex;width:100%}
+  .pricing-tabs button{flex:1;padding:10px 8px;font-size:13.5px;line-height:1.25}
+  .pricing-grid{gap:12px;margin-top:18px}
+  .pricing-card{padding:18px 18px 16px;gap:10px;border-radius:18px}
+  .pricing-card:not(.pricing-quote){display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:start}
+  .pricing-card:not(.pricing-quote)>*{grid-column:1/-1}
+  .pricing-card:not(.pricing-quote)>.pricing-name{grid-column:1;grid-row:1;align-self:center}
+  .pricing-card:not(.pricing-quote)>.pricing-price{grid-column:2;grid-row:1;flex-direction:column;align-items:flex-end;gap:2px;flex-wrap:nowrap}
+  .pricing-price strong{font-size:2rem}
+  .pricing-quote .pricing-price strong{font-size:1.6rem}
+  .pricing-price span{font-size:.75rem}
+  .pricing-card>p:not(.pricing-name):not(.pricing-price){font-size:14.5px;line-height:1.5}
+  .pricing-card .pill{margin-top:4px}
+}
+/* Formulario: plan de interés */
+.plan-chosen{grid-column:1/-1;margin:0 0 4px;font-size:14.5px;background:rgba(185,205,179,.16);border:1px solid rgba(185,205,179,.4);border-radius:12px;padding:10px 14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.plan-chosen[hidden]{display:none}
+.plan-chosen button{margin-left:auto;font:inherit;font-size:13px;color:inherit;background:transparent;border:0;text-decoration:underline;cursor:pointer;min-height:32px}
+/* Connect compacto en la portada */
+.connect-more{margin:20px 0 0}

@@ -33,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./styles.css?v=12">
+<link rel="stylesheet" href="./styles.css?v=13">
 </head>
 <body>
 
@@ -45,12 +45,10 @@
     </a>
     <nav class="nav" aria-label="Principal">
       <a href="#plataforma">Plataforma</a>
-      <a class="nav-connect" href="#connect"><span class="nc-pre">ETNARA </span>Connect</a>
       <a href="#smartmatch">SmartMatch</a>
-      <a href="#roles">Para quién</a>
-      <a href="#cumplimiento">Documentos</a>
       <a href="#precios">Precios</a>
       <a href="#fundadoras">Fundadoras</a>
+      <a class="nav-connect" href="#connect"><span class="nc-pre">ETNARA </span>Connect</a>
       <a href="#preguntas">Preguntas</a>
     </nav>
     <div class="header-actions">
@@ -64,12 +62,10 @@
   </div>
   <div class="mobile-menu" id="menu-movil">
     <a href="#plataforma">Plataforma</a>
-    <a href="#connect">ETNARA Connect</a>
     <a href="#smartmatch">SmartMatch</a>
-    <a href="#roles">Para quién</a>
-    <a href="#cumplimiento">Documentos</a>
     <a href="#precios">Precios</a>
     <a href="#fundadoras">Fundadoras</a>
+    <a href="#connect">ETNARA Connect</a>
     <a href="#preguntas">Preguntas</a>
     <a href="https://app.etnaracare.com/">Entrar</a>
     <a class="pill pill-cream" href="#demo">Solicitar demo</a>
@@ -81,9 +77,9 @@
   <svg class="hero-mark" viewBox="0 0 400 400" aria-hidden="true"><text x="200" y="320" text-anchor="middle">E</text></svg>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="chip"><span>Desarrollado en Puerto Rico</span>Para agencias de cuidado</p>
+      <p class="chip"><span>Desarrollado en Puerto Rico</span>Para agencias, hogares y cuidadores</p>
       <h1>Menos trabajo administrativo. <em>Más control de tu operación.</em></h1>
-      <p class="lead">Organiza tu personal, turnos, documentos y reportes desde una sola plataforma diseñada para las necesidades de las agencias de cuidado en Puerto Rico.</p>
+      <p class="lead">Organiza tu personal, turnos, documentos y reportes desde una sola plataforma diseñada para agencias de cuidado, hogares de envejecientes y cuidadores independientes en Puerto Rico.</p>
       <div class="actions">
         <a class="pill pill-cream pill-lg" href="#demo">Solicita una demostración
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -131,7 +127,7 @@
     </span>
     <div>
       <p class="made-in-kicker">DESARROLLADO EN PUERTO RICO</p>
-      <p class="made-in-text">Tecnología desarrollada en Puerto Rico, para las necesidades de las agencias de cuidado.</p>
+      <p class="made-in-text">Tecnología desarrollada en Puerto Rico, para quienes organizan el cuidado cada día.</p>
     </div>
   </div>
 </section>
@@ -312,7 +308,6 @@
         <li>Documentos vigentes y vencidos a simple vista</li>
         <li>Credenciales vinculadas a cada empleado</li>
         <li>Vencimientos próximos señalados a tiempo</li>
-        <li>Enlace temporal para inspectores <span class="soon soon-inline">Próximamente</span></li>
       </ul>
     </div>
     <div class="ready-card reveal">
@@ -323,7 +318,6 @@
       <div class="doc"><i class="dot dot-clay"></i><div><b>Certificación CPR · María G.</b><span>Vence en 12 días</span></div><em class="tag tag-clay">12 días</em></div>
       <div class="doc"><i class="dot dot-gold"></i><div><b>Póliza de seguro</b><span>Vencimiento no informado</span></div><em class="tag tag-gold">Revisar</em></div>
       <div class="doc"><i class="dot dot-green"></i><div><b>Licencia del establecimiento</b><span>Vigente hasta marzo 2027</span></div><em class="tag tag-green">Vigente</em></div>
-      <div class="inspector"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>Enlace para inspectores · próximamente</div>
       <p class="fineprint">Ejemplo con datos ficticios</p>
     </div>
   </div>
@@ -339,78 +333,87 @@
       <p>Selecciona tu modalidad: cuidador independiente, agencia de cuidado u hogar de envejecientes. Tarifas mensuales en dólares estadounidenses.</p>
     </div>
 
+    <div class="pricing-tabs" role="tablist" aria-label="Modalidad" hidden>
+      <button type="button" role="tab" id="tab-agencias" aria-controls="grupo-agencias" aria-selected="true">Independientes y agencias</button>
+      <button type="button" role="tab" id="tab-hogares" aria-controls="grupo-hogares" aria-selected="false">Hogares de envejecientes</button>
+    </div>
+
+    <div class="pricing-group" id="grupo-agencias" role="tabpanel" aria-labelledby="tab-agencias">
     <h3 class="pricing-subtitle">Cuidadores independientes y agencias</h3>
     <div class="pricing-grid">
       <article class="pricing-card reveal">
         <p class="pricing-name">Cuidador independiente</p>
         <p class="pricing-price"><strong>$60</strong><span>USD / mes</span></p>
         <p><strong>1 cuidador independiente.</strong> Organiza tu servicio de cuidado desde una sola cuenta.</p>
-        <a class="pill pill-navy" href="#demo">Consultar plan Independiente</a>
+        <a class="pill pill-navy" href="#demo" data-plan="Cuidador independiente" data-tipo="Cuidador independiente">Consultar plan Independiente</a>
       </article>
       <article class="pricing-card pricing-featured reveal">
         <p class="pricing-name">Agencia · hasta 10 cuidadores</p>
         <p class="pricing-price"><strong>$99</strong><span>USD / mes</span></p>
         <p>Para agencias con <strong>1 a 10 cuidadores activos</strong>.</p>
-        <a class="pill pill-navy" href="#demo">Consultar plan Agencia 10</a>
+        <a class="pill pill-navy" href="#demo" data-plan="Agencia · hasta 10 cuidadores" data-tipo="Agencia de cuido en el hogar">Consultar plan Agencia 10</a>
       </article>
       <article class="pricing-card reveal">
         <p class="pricing-name">Agencia · de 11 a 20 cuidadores</p>
         <p class="pricing-price"><strong>$179</strong><span>USD / mes</span></p>
         <p>Para agencias con <strong>11 a 20 cuidadores activos</strong>.</p>
-        <a class="pill pill-navy" href="#demo">Consultar plan Agencia 20</a>
+        <a class="pill pill-navy" href="#demo" data-plan="Agencia · de 11 a 20 cuidadores" data-tipo="Agencia de cuido en el hogar">Consultar plan Agencia 20</a>
       </article>
-      <article class="pricing-card reveal">
+      <article class="pricing-card pricing-quote reveal">
         <p class="pricing-name">Agencia · más de 20 cuidadores</p>
         <p class="pricing-price"><strong>Cotización</strong><span>personalizada</span></p>
         <p>Para agencias con <strong>21 o más cuidadores activos</strong>.</p>
-        <a class="pill pill-navy" href="#demo">Solicitar cotización de agencia</a>
+        <a class="pill pill-navy" href="#demo" data-plan="Agencia · más de 20 cuidadores" data-tipo="Agencia de cuido en el hogar">Solicitar cotización de agencia</a>
       </article>
     </div>
+    </div>
 
-    <h3 class="pricing-subtitle" style="margin-top:2.5rem">Hogares de envejecientes</h3>
-    <p class="pricing-note" style="margin-top:0">Elige el plan según la cantidad de residentes activos del hogar. Precios fundadores sujetos a disponibilidad y a una oferta aceptada por escrito.</p>
+    <div class="pricing-group" id="grupo-hogares" role="tabpanel" aria-labelledby="tab-hogares">
+    <h3 class="pricing-subtitle">Hogares de envejecientes</h3>
+    <p class="pricing-note" style="margin-top:0">Elige el plan según la cantidad de residentes activos del hogar. Precios fundadores propuestos, sujetos a confirmación en la Orden de Suscripción.</p>
     <div class="pricing-grid">
       <article class="pricing-card reveal">
         <p class="pricing-name">Hogar 5</p>
         <p class="pricing-price"><strong>$99</strong><span>USD / mes</span></p>
         <p><strong>Hasta 5 residentes activos.</strong></p>
         <p>Precio fundador propuesto: <strong>$79/mes</strong>.</p>
-        <a class="pill pill-navy" href="#demo">Consultar Hogar 5</a>
+        <a class="pill pill-navy" href="#demo" data-plan="Hogar 5" data-tipo="Hogar o égida de adultos mayores">Consultar Hogar 5</a>
       </article>
       <article class="pricing-card pricing-featured reveal">
         <p class="pricing-name">Hogar 10</p>
         <p class="pricing-price"><strong>$179</strong><span>USD / mes</span></p>
         <p><strong>Hasta 10 residentes activos.</strong></p>
         <p>Precio fundador propuesto: <strong>$129/mes</strong>.</p>
-        <a class="pill pill-navy" href="#demo">Consultar Hogar 10</a>
+        <a class="pill pill-navy" href="#demo" data-plan="Hogar 10" data-tipo="Hogar o égida de adultos mayores">Consultar Hogar 10</a>
       </article>
       <article class="pricing-card reveal">
         <p class="pricing-name">Hogar 20</p>
         <p class="pricing-price"><strong>$279</strong><span>USD / mes</span></p>
         <p><strong>Hasta 20 residentes activos.</strong></p>
         <p>Precio fundador propuesto: <strong>$199/mes</strong>.</p>
-        <a class="pill pill-navy" href="#demo">Consultar Hogar 20</a>
+        <a class="pill pill-navy" href="#demo" data-plan="Hogar 20" data-tipo="Hogar o égida de adultos mayores">Consultar Hogar 20</a>
       </article>
       <article class="pricing-card reveal">
         <p class="pricing-name">Hogar 35</p>
         <p class="pricing-price"><strong>$399</strong><span>USD / mes</span></p>
         <p><strong>Hasta 35 residentes activos.</strong></p>
         <p>Precio fundador propuesto: <strong>$289/mes</strong>.</p>
-        <a class="pill pill-navy" href="#demo">Consultar Hogar 35</a>
+        <a class="pill pill-navy" href="#demo" data-plan="Hogar 35" data-tipo="Hogar o égida de adultos mayores">Consultar Hogar 35</a>
       </article>
       <article class="pricing-card reveal">
         <p class="pricing-name">Hogar 50</p>
         <p class="pricing-price"><strong>$529</strong><span>USD / mes</span></p>
         <p><strong>Hasta 50 residentes activos.</strong></p>
         <p>Precio fundador propuesto: <strong>$379/mes</strong>.</p>
-        <a class="pill pill-navy" href="#demo">Consultar Hogar 50</a>
+        <a class="pill pill-navy" href="#demo" data-plan="Hogar 50" data-tipo="Hogar o égida de adultos mayores">Consultar Hogar 50</a>
       </article>
-      <article class="pricing-card reveal">
+      <article class="pricing-card pricing-quote reveal">
         <p class="pricing-name">Hogar · más de 50</p>
         <p class="pricing-price"><strong>Cotizar</strong><span>según capacidad</span></p>
         <p><strong>51 o más residentes activos.</strong> Propuesta personalizada.</p>
-        <a class="pill pill-navy" href="#demo">Solicitar cotización</a>
+        <a class="pill pill-navy" href="#demo" data-plan="Hogar · más de 50" data-tipo="Hogar o égida de adultos mayores">Solicitar cotización</a>
       </article>
+    </div>
     </div>
     <p class="pricing-note">Los precios publicados son propuestas comerciales por modalidad. Se confirmarán las funcionalidades, condiciones de promoción, límites y cualquier impuesto aplicable en la Orden de Suscripción antes de contratar. No se activa ningún cobro al solicitar una demostración.</p>
   </div>
@@ -447,12 +450,6 @@
       <p class="connect-free"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg> Gratis para las familias</p>
     </div>
 
-    <ol class="connect-steps reveal" aria-label="Cómo funcionará">
-      <li><span class="connect-step-n">1</span><div><h3>La familia cuenta qué necesita</h3><p>Municipio, horario, tipo de cuido y fecha de inicio, desde el celular.</p></div></li>
-      <li><span class="connect-step-n">2</span><div><h3>Responden proveedores compatibles</h3><p>Solo agencias y cuidadores verificados, cerca y con disponibilidad, reciben la solicitud.</p></div></li>
-      <li><span class="connect-step-n">3</span><div><h3>La familia decide</h3><p>Compara, conversa y elige. Sus datos de contacto solo se comparten con su autorización.</p></div></li>
-    </ol>
-
     <div class="connect-grid">
       <article class="connect-card reveal">
         <span class="connect-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span>
@@ -468,22 +465,7 @@
       </article>
     </div>
 
-    <div class="connect-care reveal">
-      <div>
-        <p class="connect-care-kicker">INTEGRADO CON ETNARA CARE</p>
-        <h3>De la solicitud al servicio diario, sin volver a empezar</h3>
-      </div>
-      <ul>
-        <li>Cuando la familia lo autoriza, el servicio acordado pasa a ETNARA Care sin volver a escribir sus datos.</li>
-        <li>La agencia o el cuidador administra allí los turnos, el personal y la comunicación con la familia.</li>
-        <li>Los proveedores de Connect usan ETNARA Care y entran con su misma cuenta.</li>
-      </ul>
-    </div>
-
-    <div class="connect-launch reveal">
-      <p><b>¿Quieres saber cuándo abre ETNARA Connect?</b> Déjanos tus datos y te avisaremos del lanzamiento.</p>
-      <a class="pill pill-cream" href="connect/#interes" data-connect="lanzamiento">Recibir información del lanzamiento</a>
-    </div>
+    <p class="connect-more reveal"><a class="pill pill-ghost" href="connect/">Ver cómo funcionará ETNARA Connect</a></p>
 
     <div class="connect-note reveal">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>
@@ -543,6 +525,8 @@
     <h2>Menos llamadas, menos papeles, <em>más cuidado.</em></h2>
     <p>Completa tus datos para preparar un correo de solicitud de demostración. Al terminar, envíalo desde tu aplicación de correo.</p>
     <form class="demo-form" id="demo-form" novalidate>
+      <input type="hidden" name="plan" id="f-plan" value="">
+      <p class="plan-chosen" id="plan-chosen" hidden>Plan de interés: <b id="plan-chosen-name"></b> <button type="button" id="plan-clear" aria-label="Quitar el plan de interés">Quitar</button></p>
       <div class="field">
         <label for="f-nombre">Tu nombre</label>
         <input id="f-nombre" name="nombre" type="text" autocomplete="name" maxlength="120" required>
@@ -560,19 +544,20 @@
         <input id="f-email" name="email" type="email" autocomplete="email" maxlength="254">
       </div>
       <div class="field">
-        <label for="f-empleados">Cantidad de empleados</label>
+        <label for="f-empleados">Cuidadores o empleados</label>
         <select id="f-empleados" name="empleados" required>
           <option value="">Escoge una opción</option>
+          <option>Solo yo</option>
           <option>1 a 10</option>
-          <option>11 a 25</option>
-          <option>26 a 50</option>
-          <option>Más de 50</option>
+          <option>11 a 20</option>
+          <option>Más de 20</option>
         </select>
       </div>
       <div class="field">
         <label for="f-tipo">Tipo de organización</label>
         <select id="f-tipo" name="tipo" required>
           <option value="">Escoge una opción</option>
+          <option>Cuidador independiente</option>
           <option>Agencia de cuido en el hogar</option>
           <option>Hogar o égida de adultos mayores</option>
           <option>Centro de día para adultos</option>
@@ -645,6 +630,6 @@
   </div>
 </footer>
 
-<script src="./script.js?v=6"></script>
+<script src="./script.js?v=7"></script>
 </body>
 </html>

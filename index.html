@@ -33,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./styles.css?v=13">
+<link rel="stylesheet" href="./styles.css?v=14">
 </head>
 <body>
 
@@ -77,7 +77,7 @@
   <svg class="hero-mark" viewBox="0 0 400 400" aria-hidden="true"><text x="200" y="320" text-anchor="middle">E</text></svg>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="chip"><span>Desarrollado en Puerto Rico</span>Para agencias, hogares y cuidadores</p>
+      <p class="chip"><span><i class="pulse" aria-hidden="true"></i>Desarrollado en Puerto Rico</span>Para agencias, hogares y cuidadores</p>
       <h1>Menos trabajo administrativo. <em>Más control de tu operación.</em></h1>
       <p class="lead">Organiza tu personal, turnos, documentos y reportes desde una sola plataforma diseñada para agencias de cuidado, hogares de envejecientes y cuidadores independientes en Puerto Rico.</p>
       <div class="actions">
@@ -95,15 +95,24 @@
 
     <div class="hero-visual">
       <div class="today-card">
+        <div class="app-bar" aria-hidden="true">
+          <span class="app-dots"><i></i><i></i><i></i></span>
+          <span class="app-url"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>app.etnaracare.com</span>
+          <span class="app-live"><i class="pulse"></i>En vivo</span>
+        </div>
         <div class="card-head">
           <div><p class="kicker">HOY EN TU AGENCIA</p><p class="card-title">Hogar Las Palmas</p></div>
           <span class="tag tag-sand">Datos ficticios</span>
         </div>
         <div class="stats">
-          <div><span>Turnos cubiertos</span><strong data-count="11">11</strong><small>/ 12</small></div>
+          <div><span>Turnos cubiertos</span><strong data-count="11">11</strong><small>/ 12</small><i class="meter" aria-hidden="true"><b style="width:92%"></b></i></div>
           <div><span>Personal en turno</span><strong data-count="9">9</strong></div>
           <div><span>Residentes</span><strong data-count="18">18</strong></div>
           <div><span>Documentos por vencer</span><strong data-count="2">2</strong></div>
+        </div>
+        <div class="spark" aria-hidden="true">
+          <div class="spark-head"><span>Turnos cubiertos · últimos 7 días</span><b>96 %</b></div>
+          <svg viewBox="0 0 280 56" preserveAspectRatio="none"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FA88B" stop-opacity=".45"/><stop offset="1" stop-color="#8FA88B" stop-opacity="0"/></linearGradient></defs><path d="M0 40 L46 30 L93 34 L140 18 L186 24 L233 10 L280 14 L280 56 L0 56Z" fill="url(#sg)"/><path d="M0 40 L46 30 L93 34 L140 18 L186 24 L233 10 L280 14" fill="none" stroke="#4F6B4E" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
         </div>
         <p class="kicker feed-title">ACTIVIDAD</p>
         <ul class="feed">

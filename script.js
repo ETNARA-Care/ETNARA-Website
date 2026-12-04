@@ -80,7 +80,7 @@
     if (noteDirect) noteDirect.hidden = false;
   }
   var required = ['nombre', 'agencia', 'telefono', 'empleados', 'tipo'];
-  var labels = { nombre: 'Nombre', agencia: 'Agencia u hogar', telefono: 'Teléfono', email: 'Correo', empleados: 'Empleados', tipo: 'Tipo', mensaje: 'Qué quiere resolver' };
+  var labels = { nombre: 'Nombre', agencia: 'Agencia u hogar', telefono: 'Teléfono', email: 'Correo', empleados: 'Cuidadores o empleados', tipo: 'Tipo', plan: 'Plan de interés', mensaje: 'Qué quiere resolver' };
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
@@ -168,4 +168,49 @@
       if (form.elements.fundadora) form.elements.fundadora.checked = true;
     });
   });
+})();
+
+// Precios: pestañas por modalidad (sin JavaScript se muestran los dos grupos)
+(function () {
+  var tabs = document.querySelector('.pricing-tabs');
+  if (!tabs) return;
+  var btns = Array.prototype.slice.call(tabs.querySelectorAll('[role="tab"]'));
+  function select(btn, focus) {
+    btns.forEach(function (b) {
+      var on = b === btn;
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById(b.getAttribute('aria-controls'));
+      if (panel) panel.hidden = !on;
+    });
+    if (focus) btn.focus();
+  }
+  tabs.hidden = false;
+  document.getElementById('precios').classList.add('has-tabs');
+  btns.forEach(function (b, i) {
+    b.addEventListener('click', function () { select(b); });
+    b.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); select(btns[(i + (e.key === 'ArrowRight' ? 1 : btns.length - 1)) % btns.length], true); }
+    });
+  });
+  select(btns[0]);
+})();
+
+// Precios: el botón de cada plan deja anotado el plan en el formulario
+(function () {
+  var form = document.getElementById('demo-form');
+  var input = document.getElementById('f-plan');
+  var box = document.getElementById('plan-chosen');
+  var nameEl = document.getElementById('plan-chosen-name');
+  var clear = document.getElementById('plan-clear');
+  if (!form || !input || !box) return;
+  function set(plan) { input.value = plan; nameEl.textContent = plan; box.hidden = !plan; }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-plan]'), function (a) {
+    a.addEventListener('click', function () {
+      set(a.getAttribute('data-plan'));
+      var tipo = form.elements.tipo, want = a.getAttribute('data-tipo');
+      if (tipo && want && !tipo.value) Array.prototype.forEach.call(tipo.options, function (o) { if (o.text === want) tipo.value = o.value || o.text; });
+    });
+  });
+  if (clear) clear.addEventListener('click', function () { set(''); });
 })();

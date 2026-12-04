@@ -214,3 +214,15 @@
   });
   if (clear) clear.addEventListener('click', function () { set(''); });
 })();
+
+// Precios: tocar el nombre o el precio de un paquete abre o cierra «Qué incluye»
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.pricing-card'), function (card) {
+    var d = card.querySelector('.pricing-details');
+    if (!d) return;
+    card.classList.add('has-toggle');
+    Array.prototype.forEach.call(card.querySelectorAll('.pricing-name, .pricing-price'), function (el) {
+      el.addEventListener('click', function () { d.open = !d.open; });
+    });
+  });
+})();

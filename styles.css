@@ -539,3 +539,14 @@ section[id]{scroll-margin-top:76px}
   .price-table th,.price-table td{padding:10px 10px}
   .price-table caption{padding:14px 10px 4px}
 }
+/* Precios: «Qué incluye» plegable (se abre al tocar el precio o el enlace) */
+.pricing-details{border-top:1px solid var(--line);padding-top:12px}
+.pricing-details summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;cursor:pointer;font-weight:600;font-size:14.5px;color:var(--navy)}
+.pricing-details summary::-webkit-details-marker{display:none}
+.pricing-details summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--navy);border-bottom:2px solid var(--navy);transform:rotate(45deg);margin:0 4px 4px 0;transition:transform .2s}
+.pricing-details[open] summary::after{transform:rotate(-135deg);margin:4px 4px 0 0}
+.pricing-details summary:focus-visible{outline:2px solid var(--sage-ink);outline-offset:2px;border-radius:8px}
+.pricing-details>p{color:var(--muted);line-height:1.55;font-size:14.5px;margin:4px 0 12px}
+.pricing-details .pricing-list{margin-bottom:6px}
+.pricing-grid{align-items:start}
+.pricing-card.has-toggle>.pricing-price,.pricing-card.has-toggle>.pricing-name{cursor:pointer}

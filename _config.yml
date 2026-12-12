@@ -1,0 +1,5 @@
+# GitHub Pages (Jekyll) excluye por defecto las carpetas que empiezan con punto.
+# Esta línea publica únicamente /.well-known/ (security.txt, RFC 9116).
+# El resto del sitio se publica igual que antes.
+include:
+  - .well-known

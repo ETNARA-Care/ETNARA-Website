@@ -1,0 +1,10 @@
+# Política de divulgación de vulnerabilidades de ETNARA Care
+# Si encuentras una vulnerabilidad en etnaracare.com o app.etnaracare.com,
+# escríbenos. No incluyas datos de salud ni datos personales de terceros.
+#
+# PENDIENTE ANTES DE FUSIONAR: reemplazar la línea Contact con el correo
+# confirmado por Rafa (no se publica mientras diga PENDIENTE).
+Contact: mailto:PENDIENTE-CONFIRMAR@etnaracare.com
+Expires: 2027-11-30T23:59:59.000Z
+Preferred-Languages: es, en
+Canonical: https://etnaracare.com/.well-known/security.txt

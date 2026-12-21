@@ -1,6 +1,6 @@
 # Formulario de demo → backend de ETNARA (diseño, sin implementar)
 
-**Estado:** solo diseño. El backend no se ha modificado ni desplegado. El sitio sigue abriendo el correo del visitante (`FORM_ENDPOINT` vacío en `script.js`). Activarlo requiere autorización expresa.
+**Estado (21-dic-2026):** en producción. Backend: ETNARA-Backend PR #382 (migración 228, `PUBLIC_DEMO_REQUESTS=true`). El sitio envía a `FORM_ENDPOINT` y, si algo falla, abre el correo del visitante como respaldo.
 
 ## Qué hace el sitio (ya preparado en `script.js`)
 - Con `FORM_ENDPOINT` vacío: comportamiento actual (abre el correo hacia contacto@etnaracare.com).

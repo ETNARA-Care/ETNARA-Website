@@ -561,3 +561,16 @@ section[id]{scroll-margin-top:76px}
 .hero-waves .w3{animation-duration:10s}
 .hero-waves .w4,.hero-waves .w5{animation-duration:8s;animation-direction:alternate-reverse}
 @media (prefers-reduced-motion:reduce){.hero-waves path{animation:none}}
+
+/* 21-dic: la pantalla de ejemplo de la portada se comporta como un panel en vivo (datos ficticios). */
+.feed{position:relative;overflow:hidden}
+.feed li.feed-in{animation:feed-in .55s cubic-bezier(.2,.8,.2,1) both}
+.feed li.feed-out{animation:feed-out .4s ease-in both}
+@keyframes feed-in{0%{opacity:0;transform:translateY(14px)}100%{opacity:1;transform:none}}
+@keyframes feed-out{0%{opacity:1;max-height:60px}100%{opacity:0;max-height:0;padding-top:0;padding-bottom:0;border-top-width:0}}
+.feed li.feed-new p b{color:var(--green-ink)}
+.stats div.stat-flash{animation:stat-flash 1.4s ease-out}
+@keyframes stat-flash{0%{box-shadow:0 0 0 0 rgba(62,122,75,.55);border-color:#3E7A4B}100%{box-shadow:0 0 0 12px rgba(62,122,75,0)}}
+.meter b{transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.today-card.live-reset .feed,.today-card.live-reset .stats strong{transition:opacity .35s ease;opacity:.25}
+@media (prefers-reduced-motion:reduce){.feed li.feed-in,.feed li.feed-out,.stats div.stat-flash{animation:none}}

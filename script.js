@@ -226,3 +226,82 @@
     });
   });
 })();
+
+// 21-dic: panel de ejemplo «en vivo» en la portada. Todo son datos ficticios y el panel ya lo indica.
+// Sin JavaScript, con «reducir movimiento» o fuera de pantalla, queda la versión fija del HTML.
+(function () {
+  var panel = document.querySelector('[data-live-panel]');
+  var feed = panel && panel.querySelector('[data-live-feed]');
+  if (!panel || !feed || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  var initialFeed = feed.innerHTML;
+  var icons = {};
+  ['green', 'clay', 'gold'].forEach(function (tone) {
+    var el = feed.querySelector('.ico-' + tone);
+    if (el) icons[tone] = el.outerHTML;
+  });
+  var turnos = panel.querySelector('[data-stat="turnos"]');
+  var personal = panel.querySelector('[data-stat="personal"]');
+  var meter = turnos && turnos.querySelector('.meter b');
+  var initial = {
+    turnos: turnos ? turnos.querySelector('strong').getAttribute('data-count') : '',
+    personal: personal ? personal.querySelector('strong').getAttribute('data-count') : '',
+    meter: meter ? meter.style.width : ''
+  };
+
+  function setStat(box, value) {
+    if (!box) return;
+    box.querySelector('strong').textContent = value;
+    box.classList.remove('stat-flash');
+    void box.offsetWidth;
+    box.classList.add('stat-flash');
+  }
+
+  var steps = [
+    { tone: 'green', html: '<b>Ana R.</b> aceptó el turno de 3 p. m.', time: '9:32',
+      then: function () { setStat(turnos, '12'); if (meter) meter.style.width = '100%'; } },
+    { tone: 'gold', html: '<b>Certificación CPR</b> de María G. vence en 12 días', time: '10:05' },
+    { tone: 'green', html: '<b>Luis T.</b> marcó entrada en el hogar', time: '11:00',
+      then: function () { setStat(personal, '10'); } },
+    { tone: 'green', html: '<b>Informe de turno</b> aprobado por supervisión', time: '11:20' }
+  ];
+
+  var index = 0, timer = null, visible = false;
+
+  function addItem(step) {
+    var first = feed.firstElementChild;
+    if (first) {
+      first.classList.add('feed-out');
+      setTimeout(function () { if (first.parentNode === feed) feed.removeChild(first); }, 380);
+    }
+    var li = document.createElement('li');
+    li.className = 'feed-in feed-new';
+    li.innerHTML = (icons[step.tone] || '') + '<p>' + step.html + '</p><time>' + step.time + '</time>';
+    feed.appendChild(li);
+    if (step.then) step.then();
+  }
+
+  function reset() {
+    panel.classList.add('live-reset');
+    setTimeout(function () {
+      feed.innerHTML = initialFeed;
+      if (turnos) turnos.querySelector('strong').textContent = initial.turnos;
+      if (personal) personal.querySelector('strong').textContent = initial.personal;
+      if (meter) meter.style.width = initial.meter;
+      panel.classList.remove('live-reset');
+    }, 380);
+  }
+
+  function tick() {
+    if (!visible || document.hidden) return schedule(1500);
+    if (index < steps.length) { addItem(steps[index]); index += 1; schedule(3400); }
+    else { reset(); index = 0; schedule(4200); }
+  }
+  function schedule(ms) { clearTimeout(timer); timer = setTimeout(tick, ms); }
+
+  new IntersectionObserver(function (entries) {
+    visible = entries[0].isIntersecting;
+  }, { threshold: 0.35 }).observe(panel);
+  schedule(2600);
+})();

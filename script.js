@@ -269,6 +269,11 @@
 
   var index = 0, timer = null, visible = false;
 
+  // La lista conserva su alto: el evento nuevo entra por debajo mientras el más antiguo se recoge.
+  function lockHeight() { feed.style.height = ''; feed.style.height = feed.offsetHeight + 'px'; }
+  lockHeight();
+  window.addEventListener('resize', function () { if (index === 0) lockHeight(); });
+
   function addItem(step) {
     var first = feed.firstElementChild;
     if (first) {
@@ -289,6 +294,7 @@
       if (turnos) turnos.querySelector('strong').textContent = initial.turnos;
       if (personal) personal.querySelector('strong').textContent = initial.personal;
       if (meter) meter.style.width = initial.meter;
+      lockHeight();
       panel.classList.remove('live-reset');
     }, 380);
   }

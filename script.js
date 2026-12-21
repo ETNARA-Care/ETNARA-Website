@@ -65,7 +65,7 @@
 // solicitud (POST JSON) y muestra «¡Recibido!» SOLO cuando el servidor confirma {"ok":true}.
 // 429 = demasiadas solicitudes (mensaje propio). Cualquier otro fallo cae al correo como respaldo.
 (function () {
-  var FORM_ENDPOINT = '';
+  var FORM_ENDPOINT = 'https://etnara-care-backend-staging-production-2a3a.up.railway.app/public/demo-requests';
   var TO = 'contacto@etnaracare.com';
   var form = document.getElementById('demo-form');
   if (!form) return;

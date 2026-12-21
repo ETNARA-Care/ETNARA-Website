@@ -577,3 +577,40 @@ section[id]{scroll-margin-top:76px}
 
 /* 21-dic: en teléfono cada evento del panel reserva dos líneas, para que la tarjeta no cambie de alto al avanzar. */
 @media (max-width:640px){.feed li{min-height:64px}}
+
+/* 21-dic: versión de teléfono más corta. Mismo contenido, con menos aire y tarjetas compactas. */
+@media (max-width:640px){
+  .section{padding:56px 0}
+  .section-head{margin-bottom:26px;gap:12px}
+  .eco-grid{gap:10px}
+  .eco-card{padding:20px;gap:10px;border-radius:18px}
+  .eco-link{display:none}
+  #plataforma .pillars,#fundadoras .pillars{gap:10px}
+  #plataforma .pillar{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:14px;padding:16px 18px;border-radius:16px}
+  #plataforma .pillar-ico{grid-row:1 / span 2}
+  #plataforma .pillar h3{margin:1px 0 4px;font-size:17px}
+  #plataforma .pillar p,#fundadoras .pillar p{font-size:14.5px;line-height:1.5}
+  #fundadoras .pillar{padding:16px 18px;border-radius:16px}
+  #fundadoras .pillar h3{font-size:17px;margin-bottom:4px}
+  .desk-block{margin-top:36px;gap:20px}
+  .roles article{padding:18px 0 2px}
+  .role-num{font-size:28px}
+  .roles h3{margin:8px 0 6px}
+  .sm-box{padding:22px 18px;gap:26px}
+  .sm-steps{margin-top:22px}
+  .sm-steps li{padding:12px 0}
+  .connect-grid{gap:10px}
+  .connect-card{padding:20px;border-radius:16px}
+  .connect-card h3{margin:12px 0 6px;font-size:18px}
+  .connect-note{padding:14px 16px}
+  .sm-visual .agency-card{display:none}
+  .today-card .spark{display:none}
+  .hero-grid{gap:28px;padding-bottom:52px}
+}
+/* Botón fijo en teléfono: aparece al pasar la portada y se retira al llegar al formulario. */
+.sticky-cta{display:none}
+@media (max-width:640px){
+  .sticky-cta{display:flex;position:fixed;left:16px;right:16px;bottom:max(14px,env(safe-area-inset-bottom));z-index:40;align-items:center;justify-content:center;min-height:52px;border-radius:999px;background:var(--navy-deep);color:var(--cream);font-weight:600;font-size:16px;text-decoration:none;box-shadow:0 14px 34px rgba(4,10,26,.38),0 0 0 1px rgba(185,205,179,.28);transform:translateY(140%);opacity:0;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .25s ease}
+  .sticky-cta.on{transform:none;opacity:1}
+}
+@media (prefers-reduced-motion:reduce){.sticky-cta{transition:none}}

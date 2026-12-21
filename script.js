@@ -311,3 +311,22 @@
   }, { threshold: 0.35 }).observe(panel);
   schedule(2600);
 })();
+
+// 21-dic: botón fijo en teléfono. Se muestra entre la portada y el formulario; nunca encima de ninguno de los dos.
+(function () {
+  var cta = document.querySelector('[data-sticky-cta]');
+  var hero = document.querySelector('.hero');
+  var demo = document.getElementById('demo');
+  if (!cta || !hero || !demo || !('IntersectionObserver' in window)) return;
+  var heroIn = true, demoIn = false;
+  function update() {
+    var on = !heroIn && !demoIn;
+    cta.classList.toggle('on', on);
+    cta.tabIndex = on ? 0 : -1;
+    cta.setAttribute('aria-hidden', on ? 'false' : 'true');
+  }
+  new IntersectionObserver(function (e) { heroIn = e[0].isIntersecting; update(); }).observe(hero);
+  // También se retira si el formulario ya quedó atrás (pie de página).
+  new IntersectionObserver(function (e) { demoIn = e[0].isIntersecting || e[0].boundingClientRect.top < 0; update(); }, { threshold: [0, 0.05] }).observe(demo);
+  update();
+})();

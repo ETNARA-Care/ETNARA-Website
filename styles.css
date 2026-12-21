@@ -550,3 +550,14 @@ section[id]{scroll-margin-top:76px}
 .pricing-details .pricing-list{margin-bottom:6px}
 .pricing-grid{align-items:start}
 .pricing-card.has-toggle>.pricing-price,.pricing-card.has-toggle>.pricing-name{cursor:pointer}
+
+/* 21-dic: logo nuevo (la «E» con el brazo verde, igual que el portal) y ondas de marca en la portada. */
+.iso{background:url("./etnara-mark.svg?v=1") center/cover no-repeat;box-shadow:0 0 0 1px rgba(255,255,255,.2),0 6px 16px rgba(4,10,26,.28)}
+.iso-e,.iso-bar{display:none}
+.hero-waves{position:absolute;left:0;right:0;bottom:-10px;width:100%;height:clamp(240px,46%,460px);pointer-events:none;opacity:.9;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 38%);mask-image:linear-gradient(180deg,transparent 0,#000 38%)}
+@keyframes hero-wave{0%{transform:translate3d(-4%,0,0) scale(1.12,1)}50%{transform:translate3d(0,-6px,0) scale(1.12,1.04)}100%{transform:translate3d(4%,0,0) scale(1.12,1)}}
+.hero-waves path{transform-origin:50% 100%;animation:hero-wave 7s ease-in-out infinite alternate}
+.hero-waves .w2{animation-duration:8.5s;animation-direction:alternate-reverse}
+.hero-waves .w3{animation-duration:10s}
+.hero-waves .w4,.hero-waves .w5{animation-duration:8s;animation-direction:alternate-reverse}
+@media (prefers-reduced-motion:reduce){.hero-waves path{animation:none}}

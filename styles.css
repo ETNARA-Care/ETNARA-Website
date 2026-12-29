@@ -7,7 +7,7 @@
   --green-bg:#E3ECDF;--green-ink:#3E5A3D;
   --gold-bg:#F4EAD3;--gold-ink:#7A5414;
   --clay-bg:#F6E6DC;--clay-ink:#8A3F1E;
-  --serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Figtree","Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--logo:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -627,3 +627,14 @@ section[id]{scroll-margin-top:76px}
 .roles-photo img{display:block;width:100%;height:auto;border-radius:20px;border:1px solid var(--line)}
 .roles-photo figcaption{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--muted);margin-top:10px;text-align:right}
 @media (max-width:760px){.roles-photo{margin-bottom:24px}.roles-photo img{border-radius:16px}}
+
+/* Titulares en Figtree (29-dic): letra redonda y firme, sin cursivas. Fraunces queda solo en el logo. */
+.wordmark i,.eco-brand,.connect-brand,.iso-e,.hero-mark text,.desk-brand b{font-family:var(--logo)}
+h1 em,h2 em,.connect-lead em{font-style:normal}
+.hero h1,.section h2,.cta h2{font-weight:700;letter-spacing:-.035em}
+.hero h1{line-height:1}
+.desk-copy h3,.connect-care h3,.card-title,.phone-title,.form-done .done-title{font-weight:700;letter-spacing:-.02em}
+.faq-item summary{font-weight:600;letter-spacing:-.01em}
+.made-in-text,.connect-lead{font-weight:600;letter-spacing:-.02em}
+.stats strong,.desk-top b,.desk-stats strong,.mini-phone>b,.role-num,.sm-steps li>span,.ring span{font-weight:700;letter-spacing:-.02em}
+.pricing-price strong{font-weight:800;letter-spacing:-.03em}

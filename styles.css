@@ -614,3 +614,16 @@ section[id]{scroll-margin-top:76px}
   .sticky-cta.on{transform:none;opacity:1}
 }
 @media (prefers-reduced-motion:reduce){.sticky-cta{transition:none}}
+
+/* Foto en la franja «Desarrollado en Puerto Rico» */
+.made-in-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:48px;padding-top:44px;padding-bottom:44px}
+.made-in-copy{display:flex;align-items:center;gap:18px}
+.made-in-photo{margin:0;position:relative}
+.made-in-photo img{display:block;width:100%;height:auto;border-radius:20px;border:1px solid var(--line);box-shadow:0 24px 48px rgba(9,43,87,.14)}
+.made-in-photo figcaption{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--muted);margin-top:10px;text-align:right}
+@media (max-width:760px){.made-in-row{grid-template-columns:minmax(0,1fr);gap:22px;padding-top:28px;padding-bottom:28px}.made-in-photo img{border-radius:16px}}
+@media (min-width:761px){.made-in-text{font-size:clamp(24px,2.6vw,36px);line-height:1.2;margin-top:10px}.made-in-copy{align-items:flex-start}}
+.roles-photo{margin:0 0 40px}
+.roles-photo img{display:block;width:100%;height:auto;border-radius:20px;border:1px solid var(--line)}
+.roles-photo figcaption{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--muted);margin-top:10px;text-align:right}
+@media (max-width:760px){.roles-photo{margin-bottom:24px}.roles-photo img{border-radius:16px}}

@@ -33,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./styles.css?v=19">
+<link rel="stylesheet" href="./styles.css?v=20">
 </head>
 <body>
 
@@ -139,13 +139,19 @@
 
 <section class="made-in" aria-label="Desarrollado en Puerto Rico">
   <div class="wrap made-in-row reveal">
-    <span class="seal" aria-hidden="true">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
-    </span>
-    <div>
-      <p class="made-in-kicker">DESARROLLADO EN PUERTO RICO</p>
-      <p class="made-in-text">Tecnología desarrollada en Puerto Rico, para quienes organizan el cuidado cada día.</p>
+    <div class="made-in-copy">
+      <span class="seal" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      </span>
+      <div>
+        <p class="made-in-kicker">DESARROLLADO EN PUERTO RICO</p>
+        <p class="made-in-text">Tecnología desarrollada en Puerto Rico, para quienes organizan el cuidado cada día.</p>
+      </div>
     </div>
+    <figure class="made-in-photo">
+      <img src="./cuidado-en-casa.jpg" srcset="./cuidado-en-casa-640.jpg 640w, ./cuidado-en-casa.jpg 1200w" sizes="(max-width: 760px) 92vw, 460px" width="1200" height="900" loading="lazy" decoding="async" alt="Una cuidadora y una señora mayor sonríen mientras miran juntas un teléfono en la sala de una casa.">
+      <figcaption>Imagen ilustrativa.</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -263,6 +269,13 @@
       <h2>Una plataforma, <em>tres formas de usarla.</em></h2>
       <p>Cada persona entra con su propio acceso y ve solo lo que le corresponde. La agencia decide qué se comparte y con quién.</p>
     </div>
+    <figure class="roles-photo reveal">
+      <picture>
+        <source media="(max-width: 760px)" srcset="./cuidado-en-el-balcon-movil.jpg" width="720" height="540">
+        <img src="./cuidado-en-el-balcon.jpg" width="1600" height="685" loading="lazy" decoding="async" alt="Un cuidador camina del brazo de un señor mayor por un balcón con plantas; los dos sonríen.">
+      </picture>
+      <figcaption>Imagen ilustrativa.</figcaption>
+    </figure>
     <div class="roles">
       <article class="reveal"><p class="role-num">01</p><h3>Agencias de cuidado</h3><p>Administración y supervisión organizan el personal, los turnos, los documentos y los reportes desde un mismo lugar.</p></article>
       <article class="reveal"><p class="role-num">02</p><h3>Cuidadores</h3><p>Desde el celular ven sus turnos, registran su entrada, su salida y el cuidado del día, y consultan las oportunidades que publica su agencia.</p></article>
